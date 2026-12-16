@@ -466,5 +466,39 @@ const PRODUCTS = [
     extras: "TPM 2.0، غطاء خصوصية للكاميرا، شاحن 135W، لون Luna Grey"
   }
 },
+  {
+  id: "Asus TUF GAMING F16 FX610JH",
+  brand: "Asus",
+  model: "TUF F16 FX610JH-TU123",
+  price: "1430", 
+  currency: "سعر خاص لفترة محدودة",
+  image: "assets/laptops/tuf_f16_tu123.webp", // عدّل مسار الصورة حسب ملفاتك
+  description: "حاسوب ألعاب وأداء عالٍ بمعالج Intel Core i7-14650HX وكرت شاشة RTX 5050 وشاشة 16 بوصة بتردد 144Hz، مع ذاكرة DDR5 سريعة وتصميم متين بمعيار عسكري ونظام تبريد متطور لأداء مستقر.",
+  specs: {
+    cpu: "Intel Core i7-14650HX",
+    gpu: "NVIDIA GeForce RTX 5050",
+    ram: "16GB DDR5",
+    storage: "512GB PCIe Gen 4 NVMe M.2 SSD",
+    screenSize: '16.0" FHD+ / WUXGA IPS LED (1920×1200)',
+    refreshRate: "144Hz",
+    cpuDetails:"يحتوي على 16 نواة (8 أنوية أداء + 8 أنوية كفاءة) و24 مساراً، بسرعة تصل إلى 5.2GHz، مع ذاكرة مخبأة 30MB L3.",
+    cores: " 16 نواة / 24 مسار",
+    vram: "8GB GDDR7",
+    tgp: "حتى 85W ",
+    ramType: "DDR5-5600MHz، منفذا SO-DIMM ",
+    maxRam: "قابلة للتوسعة حتى 64GB",
+    panelType: " IPS-Level مضادة للتوهج (Anti-Glare) بنسبة أبعاد 16:10",
+    brightness: "300 nits",
+    colorGamut: "100% sRGB",
+    battery: "63Wh(4 خلايا Li-ion)",
+    cooling: "نظام تبريد مزدوج محسن للألعاب (Dual Fans) مع أنابيب حرارية وفتحات تهوية خلفية وجانبية.",
+    ports: "1x USB 3.2 Gen 2 Type-C (10Gbps), 3x منافذ USB Type-A (منفذا USB 3.2 Gen 1 ومنفذ USB 2.0), 1x HDMI 2.1، منفذ شبكة RJ-45 Gigabit LAN，ومنفذ صوت 3.5mm.",
+    wifi: " Wi-Fi 6 (802.11ax) مزدوج النطاق (2×2)",
+    bluetooth: "Bluetooth 5.4",
+    weight: "2.2 كغ",
+    os: "Windows 11 Home",
+    extras: "كاميرا 1080P FHD، صوت Dolby Atmos مع تقنية عزل الضوضاء بالذكاء الاصطناعي، متانة بمعيار عسكري MIL-STD-810H، وشاحن بقدرة 150W."
+  }
+},
   
 ];
